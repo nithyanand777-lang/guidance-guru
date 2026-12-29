@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Guidance Guru helps students and working professionals explore career choices, build practical skills, and plan their next move. Based in Bengaluru.">
+<meta name="theme-color" content="#f5f3e9">
+<title>Guidance Guru | Career guidance in Bengaluru</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script src="./script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a href="./" class="brand" aria-label="Guidance Guru home"><img src="./icon.svg" alt="" width="38" height="38">Guidance<span>Guru</span></a>
+<nav aria-label="Main navigation"><a href="#paths">Career paths</a><a href="#approach">Approach</a><a class="nav-cta" href="#planner">Plan a next step <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="main">
+<section class="wrap hero" aria-labelledby="hero-title">
+<div>
+<p class="eyebrow"><span></span> Career guidance · Bengaluru</p>
+<h1 id="hero-title">Find a direction.<br><em>Make your move.</em></h1>
+<p class="intro">Guidance Guru helps students and working professionals compare career options, build practical skills, and decide what to do next.</p>
+<div class="actions"><a class="button" href="#paths">Explore your path <span aria-hidden="true">↘</span></a><a class="textlink" href="#planner">Try the free planner <span aria-hidden="true">↗</span></a></div>
+</div>
+<figure class="map">
+<svg viewBox="0 0 470 396" role="img" aria-labelledby="map-title map-desc">
+<title id="map-title">A map for your next move</title><desc id="map-desc">An illustrated route connects Explore, Build, and Move, with alternative routes along the way.</desc>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9ac1ad" stroke-opacity=".26"/></pattern></defs>
+<rect width="470" height="396" rx="24" fill="#153b35"/><rect x="14" y="14" width="442" height="368" rx="16" fill="url(#grid)"/>
+<text x="36" y="55" class="map-small">THE NEXT-MOVE MAP</text>
+<path d="M83 298C145 321 185 284 195 225S251 112 362 120M195 225C217 271 287 291 382 265M239 151C191 170 129 144 116 110" fill="none" stroke="#86ac98" stroke-width="2" stroke-dasharray="6 8"/>
+<path d="M83 298C145 321 185 284 195 225S251 112 362 120" fill="none" stroke="#edbd73" stroke-width="4" stroke-linecap="round"/>
+<g fill="#edbd73" stroke="#153b35" stroke-width="5"><circle cx="83" cy="298" r="10"/><circle cx="195" cy="225" r="10"/><circle cx="362" cy="120" r="13"/></g>
+<g class="map-text"><text x="51" y="345">01 Explore</text><text x="213" y="221">02 Build</text><text x="320" y="92">03 Move</text></g>
+<path d="M394 51h32m-16-16v32" stroke="#b9d2bd" stroke-width="1.5"/>
+</svg>
+</figure>
+</section>
+<section id="paths" class="section pale">
+<div class="wrap"><p class="eyebrow"><span></span> 01 / Career paths</p><h2>Start where you are.</h2>
+<div class="cards">
+<article class="card"><p class="tag">School &amp; college</p><h3>For students</h3><p>Compare streams after 10th or 12th, weigh options such as BBA and B.Com, and decide which skills to build before graduation.</p><a href="#planner" data-track="student">Plan my next step <span aria-hidden="true">↗</span></a></article>
+<article class="card"><p class="tag">Work &amp; transitions</p><h3>For professionals</h3><p>Explore a new role, take stock of your transferable skills, and make a practical plan for your résumé, LinkedIn profile, or job search.</p><a href="#planner" data-track="professional">Plan my next move <span aria-hidden="true">↗</span></a></article>
+<article class="card"><p class="tag">Practice &amp; preparation</p><h3>Build practical skills</h3><p>Explore hands-on learning in Excel, Power BI, data analytics, or AI. Start with one small project you can explain in an interview.</p><a href="#planner" data-track="skills">Find a practice project <span aria-hidden="true">↗</span></a></article>
+</div></div></section>
+<section id="approach" class="section wrap">
+<div class="section-intro"><p class="eyebrow"><span></span> 02 / Our approach</p><h2>Turn questions<br>into decisions.</h2><p>You don’t need to have the whole path figured out. Start with a decision you can act on this week.</p></div>
+<ol class="steps">
+<li><span>01</span><div><h3>Explore your options</h3><p>Clarify what matters to you and narrow the choices worth comparing.</p></div></li>
+<li><span>02</span><div><h3>Build the right skill</h3><p>Use real course outlines, job descriptions, or projects to spot a skill gap you can work on.</p></div></li>
+<li><span>03</span><div><h3>Make a move</h3><p>Set one concrete action and a date to review what you learnt.</p></div></li>
+</ol></section>
+<section id="planner" class="section dark"><div class="wrap planner">
+<div><p class="eyebrow"><span></span> 03 / Free planning tool</p><h2>What’s your<br>next step?</h2><p>Pick your situation for three practical actions. No signup. The planner doesn’t ask for personal details or store responses.</p><a class="textlink" href="./career-next-step-checklist.txt" download>Download the checklist <span aria-hidden="true">↓</span></a></div>
+<div class="planner-panel">
+<form id="career-form">
+<label for="stage">I want help with</label>
+<div class="field"><select id="stage" name="stage">
+<option value="student">Choosing a course or career path</option>
+<option value="professional">Changing roles or improving my job search</option>
+<option value="skills">Building a practical skill</option>
+</select><button type="submit">Show my plan</button></div>
+</form>
+<div id="plan-result" aria-live="polite">
+<h3>Your student action plan</h3>
+<ol><li>Shortlist two courses or careers that interest you.</li><li>Compare what you would study, the cost, and the work each could lead to.</li><li>Ask a current student or graduate one question before you decide.</li></ol>
+</div>
+<noscript><p>JavaScript is off. The downloadable checklist above covers all three paths.</p></noscript>
+</div></div></section>
+<section class="section wrap faq" aria-labelledby="faq-title">
+<div><p class="eyebrow"><span></span> Common questions</p><h2 id="faq-title">Good to know.</h2></div>
+<div><details><summary>Can I use this after 10th or 12th?</summary><p>Yes. Start with the student path. Use it to compare streams or courses before narrowing your options.</p></details>
+<details><summary>What if I’m already working?</summary><p>Use the professionals path to compare roles and identify one skill or work sample you can build before applying.</p></details>
+<details><summary>Do I need an account to use the planner?</summary><p>No. The planner runs in your browser and doesn’t send your selection anywhere.</p></details></div>
+</section>
+</main>
+<footer class="wrap footer"><a class="brand" href="./"><img src="./icon.svg" alt="" width="32" height="32">Guidance<span>Guru</span></a><p>Career guidance for students and professionals · Bengaluru, India</p><a href="#main">Back to top ↑</a></footer>
+</body></html>
